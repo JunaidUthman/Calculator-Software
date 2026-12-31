@@ -4,6 +4,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class CalculatorTest {
 
@@ -32,6 +33,11 @@ class CalculatorTest {
     @Test
     void testDivide() {
         assertEquals(2.0, calculator.divide(10.0, 5.0), 1e-6);
+    }
+
+    @Test
+    void testDivideByZero() {
+        assertThrows(IllegalArgumentException.class, () -> calculator.divide(10.0, 0.0));
     }
 
     @Test

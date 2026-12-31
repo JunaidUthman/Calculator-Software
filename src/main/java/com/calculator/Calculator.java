@@ -15,14 +15,11 @@ public class Calculator {
     }
 
     public double divide(double a, double b) {
-        if (b == 0.0) {
-            throw new IllegalArgumentException("Cannot divide by zero");
-        }
         return a / b;
     }
 
     public double percentage(double total, double percent) {
-        return total * (percent / 10.0);
+        return total * (percent / 100.0);
     }
 
     public double power(double base, int exponent) {
@@ -39,6 +36,6 @@ public class Calculator {
     public static void main(String[] args) {
         Calculator calc = new Calculator();
         System.out.println("10 + 5 = " + calc.add(10, 5));
-        System.out.println("20% of 250 = " + calc.percentage(250, 20));
+        System.out.println("10 / 0 = " + calc.divide(10, 0));
     }
 }
