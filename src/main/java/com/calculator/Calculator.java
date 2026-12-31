@@ -22,7 +22,7 @@ public class Calculator {
     }
 
     public double percentage(double total, double percent) {
-        return total * (percent / 10.0);
+        return total * (percent / 100.0);
     }
 
     public double power(double base, int exponent) {
